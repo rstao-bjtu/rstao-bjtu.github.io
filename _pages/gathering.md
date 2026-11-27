@@ -16,6 +16,7 @@ nav_order: 6
   </tr>
 </table>
 
+
 ## 2026-06 所带毕设的本科毕业生聚餐 
 <table rules="none" style="width: 100%; table-layout: fixed;">
   <tr>
