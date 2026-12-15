@@ -154,6 +154,10 @@ collections:
     output: true
   projects:
     output: true
+  thoughts:
+    defaults:
+      layout: post
+    output: true
 
 # -----------------------------------------------------------------------------
 # Jekyll settings
