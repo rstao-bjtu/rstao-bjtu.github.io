@@ -2,10 +2,39 @@
 layout: profiles
 permalink: /people/
 title: 团队成员
-description: 由于团队人员越来越多，没有足够的精力来实时更新本页面，当前成员列表可以从学校官网查询。
+description: Members of RST-Lab (PhD and Master students). More details are available on our Chinese homepage.
 nav: true
 nav_order: 3
 ---
+
+## PhD Students
+<table  rules="none">
+  <tr>
+    <td  width="255" align="center">
+      <center>
+        <img src="../assets/img/people_imgs/liuhao.jpg" width=180 />
+        <br/>
+        <font>Hao Liu</font><br/>
+        2026~<br/>AI-generated image detection<br/>ICPC silver medal
+      </center>
+    </td>
+    <td  width="255" align="center">
+      <center>
+        <img src="../assets/img/people_imgs/zhangxinhao.jpg" width=180 />
+        <br/>
+        <font>Xinhao Zhang</font><br/>
+        2026~<br/>Web agents<br/>AAAI 2027 (first author)
+      </center>
+    </td>
+    <td  width="255" align="center">
+      <center>
+        <font>Yixiong Gao</font><br/>
+        2027~<br/>Direct PhD<br/>B.Sc. from BJTU
+      </center>
+    </td>
+  </tr>
+</table>
+<br>
 
 ## MSc Students
 <table  rules="none">
@@ -14,8 +43,8 @@ nav_order: 3
       <center>
         <img src="../assets/img/people_imgs/pengchuang.jpg" width=180 />
         <br/>
-        <font>Chuang Peng</font><br/> 
-        2024~
+        <font>Chuang Peng</font><br/>
+        2024~<br/>CVPR 2026, ACL 2026 (first author)<br/>Web navigation, X-ray prohibited item detection
       </center>
     </td>
     <td  width="255" align="center">
@@ -23,7 +52,7 @@ nav_order: 3
         <img src="../assets/img/people_imgs/baogaowen.jpg" width=180 />
         <br/>
         <font>Gaowen Bao</font><br/>
-        2024~
+        2024~<br/>Industrial domain adaptation<br/>National Mathematical Contest 2nd prize
       </center>
     </td>
     <td  width="255" align="center">
@@ -31,7 +60,7 @@ nav_order: 3
         <img src="../assets/img/people_imgs/yangzhiqiang.jpg" width=180 />
         <br/>
         <font>Zhiqiang Yang</font><br/>
-        2024~
+        2024~<br/>CVPR 2026, ECCV 2026 (first author)<br/>Graduate National Scholarship
       </center>
     </td>
     <td  width="255" align="center">
@@ -39,7 +68,7 @@ nav_order: 3
         <img src="../assets/img/people_imgs/yaoshibo.png" width=180 />
         <br/>
         <font>Shibo Yao</font><br/>
-        2024~
+        2024~<br/>AAAI 2026 (first author)<br/>Graduate National Scholarship
       </center>
     </td>
   </tr>
@@ -49,30 +78,78 @@ nav_order: 3
   <tr>
     <td  width="255" align="center">
       <center>
-        <img src="../assets/img/people_imgs/zhangxinhao.jpg" width=180 />
-        <br/>
-        <font>Xinhao Zhang</font><br/> 
-        2025~
-      </center>
-    </td>
-    <td  width="255" align="center">
-      <center>
         <img src="../assets/img/people_imgs/yangjian.jpg" width=180 />
         <br/>
         <font>Jian Yang</font><br/>
-        2025~<br/>
+        2025~<br/>ECCV 2026 (first author)<br/>Deepfake detection
       </center>
     </td>
     <td  width="255" align="center">
       <center>
-        <img src="../assets/img/people_imgs/liuhao.jpg" width=180 />
-        <br/>
-        <font>Hao Liu</font><br/>
-        2025~<br/>
+        <font>Xinyang Wang</font><br/>
+        2026~<br/>Vision-and-language navigation<br/>ICPC Asia silver, Blue Bridge Cup 1st prize
+      </center>
+    </td>
+    <td  width="255" align="center">
+      <center>
+        <font>Zimo Xu</font><br/>
+        2026~<br/>Baidu Star Programming Contest 1st prize
+      </center>
+    </td>
+    <td  width="255" align="center">
+      <center>
+        <font>Liang Yi</font><br/>
+        2026~<br/>B.Sc. from BJTU
       </center>
     </td>
   </tr>
-</table> 
+</table>
+
+<table  rules="none">
+  <tr>
+    <td  width="255" align="center">
+      <center>
+        <font>Ouyu Li</font><br/>
+        2026~<br/>APMCM 2nd prize
+      </center>
+    </td>
+    <td  width="255" align="center">
+      <center>
+        <font>Yiyang Su</font><br/>
+        2026~<br/>B.Eng. from China University of Mining and Technology
+      </center>
+    </td>
+    <td  width="255" align="center">
+      <center>
+        <font>Minlong Yang</font><br/>
+        2027~<br/>B.Sc. from BJTU, rank 9/213<br/>National Scholarship
+      </center>
+    </td>
+    <td  width="255" align="center">
+      <center>
+        <font>Feicheng Li</font><br/>
+        2027~<br/>B.Sc. from BJTU
+      </center>
+    </td>
+  </tr>
+</table>
+
+<table  rules="none">
+  <tr>
+    <td  width="255" align="center">
+      <center>
+        <font>Sen Yang</font><br/>
+        2027~<br/>B.Eng. from Taiyuan University of Technology
+      </center>
+    </td>
+    <td  width="255" align="center">
+      <center>
+        <font>Yi Lin</font><br/>
+        2027~<br/>B.Eng. from Taiyuan University of Technology
+      </center>
+    </td>
+  </tr>
+</table>
 <br>
 
 ## Undergraduate Students
