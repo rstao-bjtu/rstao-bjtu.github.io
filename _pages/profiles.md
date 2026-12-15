@@ -15,7 +15,7 @@ nav_order: 3
         <img src="../assets/img/people_imgs/liuhao.jpg" width=180 />
         <br/>
         <font>Hao Liu</font><br/>
-        2026~<br/>AI-generated image detection<br/>ICPC silver medal
+        2026~<br/><span style="color:red">ICPC silver medal</span>
       </center>
     </td>
     <td  width="255" align="center">
@@ -23,7 +23,7 @@ nav_order: 3
         <img src="../assets/img/people_imgs/zhangxinhao.jpg" width=180 />
         <br/>
         <font>Xinhao Zhang</font><br/>
-        2026~<br/>Web agents<br/>AAAI 2027 (first author)
+        2026~<br/>AAAI 2027 (first author)
       </center>
     </td>
     <td  width="255" align="center">
@@ -31,7 +31,7 @@ nav_order: 3
         <img src="../assets/img/people_imgs/gaoyixiong.jpg" width=180 />
         <br/>
         <font>Yixiong Gao</font><br/>
-        2027~<br/>Direct PhD<br/>B.Sc. from BJTU
+        2027~<br/>Direct PhD<br/><span style="color:red">B.Sc. from BJTU</span>
       </center>
     </td>
   </tr>
@@ -46,7 +46,7 @@ nav_order: 3
         <img src="../assets/img/people_imgs/pengchuang.jpg" width=180 />
         <br/>
         <font>Chuang Peng</font><br/>
-        2024~<br/>CVPR 2026, ACL 2026 (first author)<br/>Web navigation, X-ray prohibited item detection
+        2024~<br/>CVPR 2026, ACL 2026 (first author)
       </center>
     </td>
     <td  width="255" align="center">
@@ -54,7 +54,7 @@ nav_order: 3
         <img src="../assets/img/people_imgs/baogaowen.jpg" width=180 />
         <br/>
         <font>Gaowen Bao</font><br/>
-        2024~<br/>Industrial domain adaptation<br/>National Mathematical Contest 2nd prize
+        2024~<br/><span style="color:red">National Mathematical Contest 2nd prize</span>
       </center>
     </td>
     <td  width="255" align="center">
@@ -62,7 +62,7 @@ nav_order: 3
         <img src="../assets/img/people_imgs/yangzhiqiang.jpg" width=180 />
         <br/>
         <font>Zhiqiang Yang</font><br/>
-        2024~<br/>CVPR 2026, ECCV 2026 (first author)<br/>Graduate National Scholarship
+        2024~<br/>CVPR 2026, ECCV 2026 (first author)<br/><span style="color:red">Graduate National Scholarship</span>
       </center>
     </td>
     <td  width="255" align="center">
@@ -70,7 +70,7 @@ nav_order: 3
         <img src="../assets/img/people_imgs/yaoshibo.jpg" width=180 />
         <br/>
         <font>Shibo Yao</font><br/>
-        2024~<br/>AAAI 2026 (first author)<br/>Graduate National Scholarship
+        2024~<br/>AAAI 2026 (first author)<br/><span style="color:red">Graduate National Scholarship</span>
       </center>
     </td>
   </tr>
@@ -83,7 +83,7 @@ nav_order: 3
         <img src="../assets/img/people_imgs/yangjian.jpg" width=180 />
         <br/>
         <font>Jian Yang</font><br/>
-        2025~<br/>ECCV 2026 (first author)<br/>Deepfake detection
+        2025~<br/>ECCV 2026 (first author)
       </center>
     </td>
     <td  width="255" align="center">
@@ -91,7 +91,7 @@ nav_order: 3
         <img src="../assets/img/people_imgs/wangxinyang.jpg" width=180 />
         <br/>
         <font>Xinyang Wang</font><br/>
-        2026~<br/>Vision-and-language navigation<br/>ICPC Asia silver, Blue Bridge Cup 1st prize
+        2026~<br/><span style="color:red">ICPC Asia silver, Blue Bridge Cup 1st prize</span>
       </center>
     </td>
     <td  width="255" align="center">
@@ -99,7 +99,7 @@ nav_order: 3
         <img src="../assets/img/people_imgs/xuzimo.jpg" width=180 />
         <br/>
         <font>Zimo Xu</font><br/>
-        2026~<br/>Baidu Star Programming Contest 1st prize
+        2026~<br/><span style="color:red">Baidu Star Programming Contest 1st prize</span>
       </center>
     </td>
     <td  width="255" align="center">
@@ -107,7 +107,7 @@ nav_order: 3
         <img src="../assets/img/people_imgs/yiliang.jpg" width=180 />
         <br/>
         <font>Liang Yi</font><br/>
-        2026~<br/>B.Sc. from BJTU
+        2026~<br/><span style="color:red">B.Sc. from BJTU</span>
       </center>
     </td>
   </tr>
@@ -120,7 +120,7 @@ nav_order: 3
         <img src="../assets/img/people_imgs/liouyu.jpg" width=180 />
         <br/>
         <font>Ouyu Li</font><br/>
-        2026~<br/>APMCM 2nd prize
+        2026~<br/><span style="color:red">APMCM 2nd prize</span>
       </center>
     </td>
     <td  width="255" align="center">
@@ -128,7 +128,7 @@ nav_order: 3
         <img src="../assets/img/people_imgs/suyiyang.jpg" width=180 />
         <br/>
         <font>Yiyang Su</font><br/>
-        2026~<br/>B.Eng. from China University of Mining and Technology
+        2026~<br/><span style="color:red">B.Eng. from China University of Mining and Technology</span>
       </center>
     </td>
     <td  width="255" align="center">
@@ -136,7 +136,7 @@ nav_order: 3
         <img src="../assets/img/people_imgs/yangminlong.jpg" width=180 />
         <br/>
         <font>Minlong Yang</font><br/>
-        2027~<br/>B.Sc. from BJTU, rank 9/213<br/>National Scholarship
+        2027~<br/><span style="color:red">B.Sc. from BJTU, rank 9/213<br/>National Scholarship</span>
       </center>
     </td>
     <td  width="255" align="center">
@@ -144,7 +144,7 @@ nav_order: 3
         <img src="../assets/img/people_imgs/lifeicheng.jpg" width=180 />
         <br/>
         <font>Feicheng Li</font><br/>
-        2027~<br/>B.Sc. from BJTU
+        2027~<br/><span style="color:red">B.Sc. from BJTU</span>
       </center>
     </td>
   </tr>
@@ -157,7 +157,7 @@ nav_order: 3
         <img src="../assets/img/people_imgs/yangsen.jpg" width=180 />
         <br/>
         <font>Sen Yang</font><br/>
-        2027~<br/>B.Eng. from Taiyuan University of Technology
+        2027~<br/><span style="color:red">B.Eng. from Taiyuan University of Technology</span>
       </center>
     </td>
     <td  width="255" align="center">
@@ -165,7 +165,7 @@ nav_order: 3
         <img src="../assets/img/people_imgs/linyi.jpg" width=180 />
         <br/>
         <font>Yi Lin</font><br/>
-        2027~<br/>B.Eng. from Taiyuan University of Technology
+        2027~<br/><span style="color:red">B.Eng. from Taiyuan University of Technology</span>
       </center>
     </td>
   </tr>
