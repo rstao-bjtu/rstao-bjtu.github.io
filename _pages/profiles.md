@@ -28,6 +28,8 @@ nav_order: 3
     </td>
     <td  width="255" align="center">
       <center>
+        <img src="../assets/img/people_imgs/gaoyixiong.jpg" width=180 />
+        <br/>
         <font>Yixiong Gao</font><br/>
         2027~<br/>Direct PhD<br/>B.Sc. from BJTU
       </center>
@@ -86,18 +88,24 @@ nav_order: 3
     </td>
     <td  width="255" align="center">
       <center>
+        <img src="../assets/img/people_imgs/wangxinyang.jpg" width=180 />
+        <br/>
         <font>Xinyang Wang</font><br/>
         2026~<br/>Vision-and-language navigation<br/>ICPC Asia silver, Blue Bridge Cup 1st prize
       </center>
     </td>
     <td  width="255" align="center">
       <center>
+        <img src="../assets/img/people_imgs/xuzimo.jpg" width=180 />
+        <br/>
         <font>Zimo Xu</font><br/>
         2026~<br/>Baidu Star Programming Contest 1st prize
       </center>
     </td>
     <td  width="255" align="center">
       <center>
+        <img src="../assets/img/people_imgs/yiliang.jpg" width=180 />
+        <br/>
         <font>Liang Yi</font><br/>
         2026~<br/>B.Sc. from BJTU
       </center>
@@ -115,18 +123,24 @@ nav_order: 3
     </td>
     <td  width="255" align="center">
       <center>
+        <img src="../assets/img/people_imgs/suyiyang.jpg" width=180 />
+        <br/>
         <font>Yiyang Su</font><br/>
         2026~<br/>B.Eng. from China University of Mining and Technology
       </center>
     </td>
     <td  width="255" align="center">
       <center>
+        <img src="../assets/img/people_imgs/yangminlong.jpg" width=180 />
+        <br/>
         <font>Minlong Yang</font><br/>
         2027~<br/>B.Sc. from BJTU, rank 9/213<br/>National Scholarship
       </center>
     </td>
     <td  width="255" align="center">
       <center>
+        <img src="../assets/img/people_imgs/lifeicheng.jpg" width=180 />
+        <br/>
         <font>Feicheng Li</font><br/>
         2027~<br/>B.Sc. from BJTU
       </center>
@@ -138,6 +152,8 @@ nav_order: 3
   <tr>
     <td  width="255" align="center">
       <center>
+        <img src="../assets/img/people_imgs/yangsen.jpg" width=180 />
+        <br/>
         <font>Sen Yang</font><br/>
         2027~<br/>B.Eng. from Taiyuan University of Technology
       </center>
