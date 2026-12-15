@@ -25,7 +25,7 @@ ninja.data = [{
           },
         },{id: "nav-日常思考",
           title: "日常思考",
-          description: "",
+          description: "关于科研、学习与生活的一些思考，点击标题阅读。",
           section: "Navigation",
           handler: () => {
             window.location.href = "/Statement/";
@@ -521,6 +521,11 @@ ninja.data = [{
           description: "another project with an image 🎉",
           section: "Projects",handler: () => {
               window.location.href = "/projects/9_project/";
+            },},{id: "thoughts-今天唠唠paper的作者署名顺序问题",
+          title: '今天唠唠paper的作者署名顺序问题',
+          description: "关于论文署名顺序的一些讨论",
+          section: "Thoughts",handler: () => {
+              window.location.href = "/thoughts/2025-04-02-paper-authorship/";
             },},{
         id: 'social-email',
         title: 'email',
