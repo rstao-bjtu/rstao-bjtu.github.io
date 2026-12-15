@@ -67,7 +67,7 @@ nav_order: 3
     </td>
     <td  width="255" align="center">
       <center>
-        <img src="../assets/img/people_imgs/yaoshibo.png" width=180 />
+        <img src="../assets/img/people_imgs/yaoshibo.jpg" width=180 />
         <br/>
         <font>Shibo Yao</font><br/>
         2024~<br/>AAAI 2026 (first author)<br/>Graduate National Scholarship
@@ -117,6 +117,8 @@ nav_order: 3
   <tr>
     <td  width="255" align="center">
       <center>
+        <img src="../assets/img/people_imgs/liouyu.jpg" width=180 />
+        <br/>
         <font>Ouyu Li</font><br/>
         2026~<br/>APMCM 2nd prize
       </center>
@@ -160,6 +162,8 @@ nav_order: 3
     </td>
     <td  width="255" align="center">
       <center>
+        <img src="../assets/img/people_imgs/linyi.jpg" width=180 />
+        <br/>
         <font>Yi Lin</font><br/>
         2027~<br/>B.Eng. from Taiyuan University of Technology
       </center>
@@ -181,7 +185,7 @@ nav_order: 3
     </td>
         <td  width="255" align="center">
       <center>
-        <img src="../assets/img/people_imgs/limanyi.png" width=180 />
+        <img src="../assets/img/people_imgs/limanyi.jpg" width=180 />
         <br/>
         <font>Manyi Li</font><br/> 
         2024~<br/>AAAI录用，TIFS在投<br/>
@@ -235,7 +239,7 @@ nav_order: 3
     </td>
         <td  width="255" align="center">
       <center>
-        <img src="../assets/img/people_imgs/liruitao.png" width=180 />
+        <img src="../assets/img/people_imgs/liruitao.jpg" width=180 />
         <br/>
         <font>Ruitao Li</font><br/>
         2024~
