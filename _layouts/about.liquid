@@ -40,6 +40,12 @@ layout: default
 
     <div class="clearfix">{{ content }}</div>
 
+    <!-- Team photo -->
+    {% if page.team_photo %}
+      <h2>团队合影</h2>
+      {% include figure.liquid path=page.team_photo class="img-fluid rounded z-depth-1" alt="RST-Lab team photo" %}
+    {% endif %}
+
     <!-- News -->
     {% if page.announcements and page.announcements.enabled %}
       <h2>

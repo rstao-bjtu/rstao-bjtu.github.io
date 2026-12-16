@@ -11,6 +11,7 @@ profile:
 
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
+team_photo: assets/img/team_photo.jpg # group photo shown on the homepage
 social: true # includes social icons at the bottom of the page
 
 announcements:
