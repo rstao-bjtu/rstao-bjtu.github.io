@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-One paper is accepted by <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=10206/">IEEE TIFS</a>. Congratulations to Haoyu, Wei Wang and all co-authors!
+One paper is accepted by <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=10206/">IEEE TIFS</a>. Congratulations to Haoyu and all co-authors!
